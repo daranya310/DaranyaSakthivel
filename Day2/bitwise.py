@@ -1,0 +1,5 @@
+a=int(input("Enter the number:"))
+b=int(input("Enter the number:"))
+print("a is binary:", bin(a))
+print("b is binary:", bin(b))
+print("bitwise:",a&b,a|b,a^b,~a,~b,a>>2,a<<2)
